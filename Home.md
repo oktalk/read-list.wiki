@@ -1,5 +1,16 @@
 # read-list
 
+* [Modularizing monolithic JS projects](https://plot.ly/javascript/modularizing-monolithic-javascript-projects/?utm_source=javascriptweekly&utm_medium=email)
+* [An Introduction To PostCSS](https://www.smashingmagazine.com/2015/12/introduction-to-postcss/)
+* [It's Time for Everyone to Learn About PostCSS](http://davidtheclark.com/its-time-for-everyone-to-learn-about-postcss/)
+* [Breaking up with Sass: it’s not you, it’s me](https://benfrain.com/breaking-up-with-sass-postcss/)
+* [JavaScript Modules: A Beginner’s Guide](https://medium.freecodecamp.com/javascript-modules-a-beginner-s-guide-783f7d7a5fcc#.563tbkb5j)
+* [CREATE A REALLY, REALLY SIMPLE OFFLINE PAGE USING SERVICE WORKERS](http://deanhume.com/Home/BlogPost/create-a-really--really-simple-offline-page-using-service-workers/10135?utm_source=javascriptweekly&utm_medium=email)
+* [Unit Test Your JavaScript Using Mocha and Chai](http://www.sitepoint.com/unit-test-javascript-mocha-chai/?utm_source=javascriptweekly&utm_medium=email)
+* [A Comparison of JavaScript Calendars and Schedulers](http://www.sitepoint.com/comparison-javascript-calendars-schedulers/?utm_source=javascriptweekly&utm_medium=email)
+* [HTML5 Canvas for Humans | 人間のためのキャンバス](https://github.com/raphamorim/origami.js?utm_source=javascriptweekly&utm_medium=email)
+* [The Javascript Site Generator](http://cdmedia.github.io/cms.js/?utm_source=javascriptweekly&utm_medium=email)
+
 * [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS/blob/master/es6%20&%20beyond/ch1.md)
 * [How to Use ES6 for Universal JavaScript Apps](https://medium.com/javascript-scene/how-to-use-es6-for-isomorphic-javascript-apps-2a9c3abe5ea2#.ealkkvfib)
 * [Trello CSS Guide](https://gist.github.com/bobbygrace/9e961e8982f42eb91b80)
