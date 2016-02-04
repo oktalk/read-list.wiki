@@ -1,5 +1,8 @@
 # read-list
 
+* [Simple examples to help you understand ES6](https://github.com/sgaurav/understanding-es6?utm_source=javascriptweekly&utm_medium=email)
+* [Building a Simple CRUD Application with Express and MongoDB](http://www.zell-weekeat.com/crud-express-mongodb/?utm_source=nodeweekly&utm_medium=email)
+* [Creating a Twitter bot with Node.js](https://medium.com/@DebashisBarman/creating-a-twitter-bot-with-node-js-bea760b80bd5#.oql41zwx9)
 * [Modularizing monolithic JS projects](https://plot.ly/javascript/modularizing-monolithic-javascript-projects/?utm_source=javascriptweekly&utm_medium=email)
 * [An Introduction To PostCSS](https://www.smashingmagazine.com/2015/12/introduction-to-postcss/)
 * [It's Time for Everyone to Learn About PostCSS](http://davidtheclark.com/its-time-for-everyone-to-learn-about-postcss/)
