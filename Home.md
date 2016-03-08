@@ -1,5 +1,6 @@
 # read-list
 
+* [Moving from Gulp to npm scripts](https://codepicnic.com/posts/moving-from-gulp-to-npm-scripts-6f3ef77ac0e3619e98159e9b6febf557/?utm_source=nodeweekly&utm_medium=email)
 * [React Starter Kit](https://github.com/richardkall/react-starter?utm_source=nodeweekly&utm_medium=email)
 * [Simple examples to help you understand ES6](https://github.com/sgaurav/understanding-es6?utm_source=javascriptweekly&utm_medium=email)
 * [Building a Simple CRUD Application with Express and MongoDB](http://www.zell-weekeat.com/crud-express-mongodb/?utm_source=nodeweekly&utm_medium=email)
