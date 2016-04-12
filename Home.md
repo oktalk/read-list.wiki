@@ -1,5 +1,6 @@
 # read-list
 
+* [Introduction to Immutable.js and Functional Programming Concepts](https://auth0.com/blog/2016/03/23/intro-to-immutable-js/)
 * [Smarter CSS builds with Webpack
 ](https://www.bensmithett.com/smarter-css-builds-with-webpack/)
 * [Bring commonJS to your Asset Pipeline](http://blog.arkency.com/2015/04/bring-commonjs-to-your-asset-pipeline/)
